@@ -1,0 +1,41 @@
+{
+  "scrapedAt": "2026-04-26",
+  "purpose": "Supplemental public web notes used for website copy. These are not Google review records.",
+  "sources": [
+    {
+      "name": "Roadtrippers",
+      "url": "https://maps.roadtrippers.com/us/east-stroudsburg-pa/food-drink/bella-artisan-bakery",
+      "notes": [
+        "Lists Bella Artisan Bakery at 809 Seven Bridge Rd, East Stroudsburg, PA 18301.",
+        "Lists phone as (570) 399-3309.",
+        "Mentions public Yelp review snippets about sourdough, eclairs, Polish baked goods, fresh selection, and friendly family service."
+      ]
+    },
+    {
+      "name": "PoconoGo",
+      "url": "https://poconogo.com/restaurant/bella-artisan-bakery/",
+      "notes": [
+        "Describes the bakery as chef-owned.",
+        "Describes a sourdough specialty and traditional Polish and Eastern European desserts and breads.",
+        "Mentions deli-cut meats, Polish packaged goods, pierogies, plum donuts, breads, cakes, cookies, babka, and pies."
+      ]
+    },
+    {
+      "name": "Xplore the Poconos",
+      "url": "https://www.xplorethepoconos.com/article/Bella-Artisan-Bakery",
+      "notes": [
+        "Describes the shop as an authentic traditional Polish bread and pastry bakery in the Poconos.",
+        "Mentions the business grew from a family baking tradition and expanded its bread, cake, pastry, and dessert offerings."
+      ]
+    },
+    {
+      "name": "Tripadvisor",
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g52558-d26892328-Reviews-Bella_Artisan_Bakery-East_Stroudsburg_Pocono_Mountains_Region_Pennsylvania.html",
+      "notes": [
+        "Lists Bella Artisan Bakery at 809 Seven Bridge Rd, East Stroudsburg, PA 18301-7943.",
+        "Shows a 5.0 rating from 2 Tripadvisor reviews in the fetched search result.",
+        "Review themes include bread quality, helpful staff, sweets, pierogies, artisan baked goods, and Polish items."
+      ]
+    }
+  ]
+}

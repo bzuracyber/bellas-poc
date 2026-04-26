@@ -1,0 +1,68 @@
+{
+  "scrapedAt": "2026-04-26",
+  "sourceUrl": "https://maps.app.goo.gl/8iiDUFwr5P8hhAYXA",
+  "resolvedGoogleMapsUrl": "https://www.google.com/maps/place/Bella+Artisan+Bakery/@41.0836971,-75.9705449,9z/data=!4m7!3m6!1s0x89c4875954b78a43:0xbda312d370f80fb!8m2!3d41.0025367!4d-75.1484374!15sCg1iZWxsYXMgYmFrZXJ5Wg8iDWJlbGxhcyBiYWtlcnmSAQZiYWtlcnmaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTXRiMHBUUlVabkVBReABAPoBBAgYEDc!16s%2Fg%2F11rr30tqdr",
+  "business": {
+    "name": "Bella Artisan Bakery",
+    "category": "Bakery",
+    "address": {
+      "street": "809 Seven Bridge Rd",
+      "city": "East Stroudsburg",
+      "state": "PA",
+      "postalCode": "18301",
+      "country": "US",
+      "formatted": "809 Seven Bridge Rd, East Stroudsburg, PA 18301"
+    },
+    "neighborhood": "Minisink Hills",
+    "phone": {
+      "display": "(570) 399-3309",
+      "international": "+1 570-399-3309",
+      "tel": "+15703993309"
+    },
+    "website": null,
+    "coordinates": {
+      "latitude": 41.0025367,
+      "longitude": -75.1484374
+    },
+    "plusCode": {
+      "compound": "2V32+2J East Stroudsburg, Pennsylvania",
+      "global": "87H62V32+2J"
+    },
+    "timezone": "America/New_York",
+    "googleRating": 4.7,
+    "currentGoogleStatus": "Closed · Opens 8 AM Tue",
+    "hoursVisibleInPayload": [
+      {
+        "day": "Sunday",
+        "date": "2026-04-26",
+        "hours": "8 AM-3 PM"
+      }
+    ],
+    "accessibility": [
+      "Wheelchair accessible entrance",
+      "Wheelchair accessible parking lot"
+    ],
+    "serviceArea": "East Stroudsburg, PA",
+    "placeIds": {
+      "cid": "0x89c4875954b78a43:0xbda312d370f80fb",
+      "placeId": "ChIJQ4q3VFmHxIkR-4APNy0x2gs",
+      "googleKnowledgeGraphId": "/g/11rr30tqdr",
+      "ownerProfileId": "109184232206106997561"
+    },
+    "images": {
+      "googlePhoto": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFduxRgA27UOrOvcz3sz0GFhBiqLvNDwJKaMlEI7HQykA5Gu7_WAKad7D4vXiWzualUGX2iZ1QKd5iNSqZsTTgqLuWeXUi2dXOQ8MIbb_NixOm-0cVb688VwoRDQn-uAhliFfA=w408-h306-k-no",
+      "streetViewThumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bnz2OMd467SMoZ31dt-EIg&cb_client=search.gws-prod.gps&w=408&h=240&yaw=194.42976&pitch=0&thumbfov=100",
+      "staticMap": "https://maps.google.com/maps/api/staticmap?center=41.0836971%2C-75.9705449&zoom=9&size=900x900&language=en&sensor=false"
+    }
+  },
+  "googleReviews": {
+    "ratingVisible": 4.7,
+    "individualReviewsVisibleInPublicPayload": [],
+    "notes": "The public Google Maps preview payload fetched on 2026-04-26 did not expose individual Google review text, reviewer names, dates, or review count. No review records were fabricated."
+  },
+  "scrapeLimitations": [
+    "The Google Maps web UI is JavaScript-driven and the public preview payload only returned selected business metadata.",
+    "Individual Google reviews were not accessible from the fetched public payload without using private APIs, credentials, a browser session, or bypassing Google controls.",
+    "Hours beyond the Sunday row and current status were not exposed in the fetched Google payload."
+  ]
+}

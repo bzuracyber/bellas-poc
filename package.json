@@ -1,0 +1,9 @@
+{
+  "name": "bella-artisan-bakery-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website for Bella Artisan Bakery built from public Google Maps data.",
+  "scripts": {
+    "start": "python3 -m http.server 4173"
+  }
+}
