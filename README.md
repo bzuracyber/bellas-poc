@@ -5,6 +5,8 @@ Static website repo for Bella Artisan Bakery in East Stroudsburg, PA.
 ## Source data
 
 - `source-data/google-page.json` contains the public Google Maps payload fields that were accessible on April 26, 2026.
+- `source-data/google-reviews.json` contains Google review excerpts and owner responses supplied by the owner/user in chat on April 26, 2026.
+- `source-data/pocono-mountains-listing.json` contains structured data scraped from the Pocono Mountains Visitors Bureau listing.
 - `source-data/public-web-notes.json` contains supplemental public web notes used for non-review marketing copy.
 
 The Google Maps payload exposed a `4.7` rating, business metadata, current status, address, phone, coordinates, accessibility details, and image/map references. It did not expose individual Google review text, reviewer names, review dates, or review count in the public payload fetched during this scrape.
