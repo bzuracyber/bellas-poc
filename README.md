@@ -21,6 +21,11 @@ Then open `http://127.0.0.1:4173`.
 
 The site can also be opened directly from `index.html`.
 
+## Brand assets
+
+- `assets/bella-logo.svg` is a cleaned vector logo based on the supplied storefront sign photo.
+- `assets/favicon.svg` is the favicon derived from the same sign design.
+
 ## Photo inventory
 
 The current landing page uses six verified business photos:

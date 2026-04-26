@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bella Artisan Bakery">
+  <path d="M7 58V26C7 10 17 3 32 3s25 7 25 23v32H7Z" fill="#fbfbf5"/>
+  <path d="M7 58V26C7 10 17 3 32 3s25 7 25 23v32H7Z" fill="none" stroke="#18304a" stroke-width="4"/>
+  <text x="32" y="24" fill="#18304a" font-family="Georgia, 'Times New Roman', serif" font-size="10" font-style="italic" text-anchor="middle">Bella</text>
+  <text x="32" y="39" fill="#18304a" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="900" text-anchor="middle">ARTISAN</text>
+  <text x="32" y="52" fill="#8f2435" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="900" text-anchor="middle">BAKERY</text>
+</svg>
