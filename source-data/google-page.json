@@ -50,6 +50,15 @@
       "ownerProfileId": "109184232206106997561"
     },
     "images": {
+      "accessibleLandingPhotoUrls": [
+        "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFduxRgA27UOrOvcz3sz0GFhBiqLvNDwJKaMlEI7HQykA5Gu7_WAKad7D4vXiWzualUGX2iZ1QKd5iNSqZsTTgqLuWeXUi2dXOQ8MIbb_NixOm-0cVb688VwoRDQn-uAhliFfA"
+      ],
+      "extractedButNotUsed": [
+        {
+          "url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bnz2OMd467SMoZ31dt-EIg&cb_client=search.gws-prod.gps&w=408&h=240&yaw=194.42976&pitch=0&thumbfov=100",
+          "reason": "Returned HTTP 404 during verification on 2026-04-26."
+        }
+      ],
       "googlePhoto": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFduxRgA27UOrOvcz3sz0GFhBiqLvNDwJKaMlEI7HQykA5Gu7_WAKad7D4vXiWzualUGX2iZ1QKd5iNSqZsTTgqLuWeXUi2dXOQ8MIbb_NixOm-0cVb688VwoRDQn-uAhliFfA=w408-h306-k-no",
       "streetViewThumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bnz2OMd467SMoZ31dt-EIg&cb_client=search.gws-prod.gps&w=408&h=240&yaw=194.42976&pitch=0&thumbfov=100",
       "staticMap": "https://maps.google.com/maps/api/staticmap?center=41.0836971%2C-75.9705449&zoom=9&size=900x900&language=en&sensor=false"
@@ -63,6 +72,7 @@
   "scrapeLimitations": [
     "The Google Maps web UI is JavaScript-driven and the public preview payload only returned selected business metadata.",
     "Individual Google reviews were not accessible from the fetched public payload without using private APIs, credentials, a browser session, or bypassing Google controls.",
+    "The fetched public payload exposed one accessible business photo URL. Repeated photo entries in the payload were alternate sizes of the same Google business photo.",
     "Hours beyond the Sunday row and current status were not exposed in the fetched Google payload."
   ]
 }
