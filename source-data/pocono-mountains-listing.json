@@ -29,6 +29,7 @@
     "typeOfFood": "Cookies, Breads, Cakes",
     "hours": "T-Th: 9 a.m. to 6 p.m.; Fri-Sat 8 a.m. to 6 p.m.; Sun 9 a.m. to 3 p.m."
   },
+  "mediaCount": 5,
   "media": [
     {
       "name": "Bella Bakery",

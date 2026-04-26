@@ -344,6 +344,11 @@ footer p {
   --line-on-dark: rgba(243, 236, 223, 0.14);
   --photo-main: url("https://lh3.googleusercontent.com/gps-cs-s/APNQkAFduxRgA27UOrOvcz3sz0GFhBiqLvNDwJKaMlEI7HQykA5Gu7_WAKad7D4vXiWzualUGX2iZ1QKd5iNSqZsTTgqLuWeXUi2dXOQ8MIbb_NixOm-0cVb688VwoRDQn-uAhliFfA=w1400-h1050-k-no");
   --photo-street: url("https://lh3.googleusercontent.com/gps-cs-s/APNQkAFduxRgA27UOrOvcz3sz0GFhBiqLvNDwJKaMlEI7HQykA5Gu7_WAKad7D4vXiWzualUGX2iZ1QKd5iNSqZsTTgqLuWeXUi2dXOQ8MIbb_NixOm-0cVb688VwoRDQn-uAhliFfA=w1400-h1050-k-no");
+  --photo-pocono-1: url("https://assets.simpleviewinc.com/simpleview/image/upload/crm/poconos/309005515_170574905560907_683824587189828183_n_1D348913-C0AF-18FF-13180EB6650B02F1-1d348763eb52ec1_1d348fe8-ab7f-6e24-030866b72e8beaf5.jpg");
+  --photo-pocono-2: url("https://assets.simpleviewinc.com/simpleview/image/upload/crm/poconos/315102628_182234484394949_768912101559487788_n_1D37266E-FAB1-9388-BECC964EE1C8E7B1-1d37251a934a3fa_1d372d14-a9f4-b32a-d1dfcea30a4e3364.jpg");
+  --photo-pocono-3: url("https://assets.simpleviewinc.com/simpleview/image/upload/crm/poconos/315436019_182234541061610_2348721767146542323_n_1D394F87-A3F4-FAF6-15C04E46117D093B-1d394e57f7cb565_1d395b89-b253-482f-71dd98138ed9e925.jpg");
+  --photo-pocono-4: url("https://assets.simpleviewinc.com/simpleview/image/upload/crm/poconos/315436019_182234541061610_2348721767146542323_n_1D392A6B-97EF-7556-C4642ECD9A09AAB6-1d39292e07a896d_1d3930bc-eb55-1aaf-38b10d7301adff1e.jpg");
+  --photo-pocono-5: url("https://assets.simpleviewinc.com/simpleview/image/upload/crm/poconos/315554163_182234437728287_6613244138755152504_n_1D3B99DF-018B-1F2C-0AD23047086EBA23-1d3b9894fd224ca_1d3ba0eb-d693-a82b-cbdc3a949f034409.jpg");
 }
 
 body {
@@ -621,6 +626,26 @@ h2 em {
 
 .photo-street {
   background-image: var(--photo-street);
+}
+
+.photo-pocono-1 {
+  background-image: var(--photo-pocono-1);
+}
+
+.photo-pocono-2 {
+  background-image: var(--photo-pocono-2);
+}
+
+.photo-pocono-3 {
+  background-image: var(--photo-pocono-3);
+}
+
+.photo-pocono-4 {
+  background-image: var(--photo-pocono-4);
+}
+
+.photo-pocono-5 {
+  background-image: var(--photo-pocono-5);
 }
 
 .card-img {

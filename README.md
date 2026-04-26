@@ -20,3 +20,12 @@ npm run start
 Then open `http://127.0.0.1:4173`.
 
 The site can also be opened directly from `index.html`.
+
+## Photo inventory
+
+The current landing page uses six verified business photos:
+
+- 1 accessible Google Maps business photo from `source-data/google-page.json`.
+- 5 Pocono Mountains Visitors Bureau listing photos from `source-data/pocono-mountains-listing.json`.
+
+The Xplore the Poconos article references an additional gallery in indexed text, but direct HTML fetches from the runtime environment returned a host-level "Site not found" response, so those image URLs could not be extracted locally.
