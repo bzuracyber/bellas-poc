@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-labelledby="title desc">
   <title id="title">Bella Artisan Bakery and Deli</title>
   <desc id="desc">A refined arched sign logo based on the Bella Artisan Bakery and Deli storefront photo.</desc>
   <defs>
-    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="150%">
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="160%">
       <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#0e1622" flood-opacity="0.18"/>
     </filter>
   </defs>
   <g fill="none" fill-rule="evenodd" filter="url(#soft-shadow)">
-    <path d="M36 205V92C36 44 77 17 180 17s144 27 144 75v113H36Z" fill="#fbfbf5"/>
-    <path d="M36 205V92C36 44 77 17 180 17s144 27 144 75v113H36Z" stroke="#18304a" stroke-width="8"/>
-    <path d="M52 194h256" stroke="#d8d3c6" stroke-width="3" stroke-linecap="round"/>
+    <path d="M36 224V92C36 44 77 17 180 17s144 27 144 75v132H36Z" fill="#fbfbf5"/>
+    <path d="M36 224V92C36 44 77 17 180 17s144 27 144 75v132H36Z" stroke="#18304a" stroke-width="8"/>
+    <path d="M52 213h256" stroke="#d8d3c6" stroke-width="3" stroke-linecap="round"/>
   </g>
   <text x="180" y="67" fill="#18304a" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic" text-anchor="middle">Bella</text>
   <text x="180" y="121" fill="#18304a" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" letter-spacing="1.2" text-anchor="middle">ARTISAN</text>
   <text x="180" y="170" fill="#8f2435" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="900" letter-spacing="1.5" text-anchor="middle">BAKERY</text>
-  <text x="180" y="204" fill="#18304a" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900" letter-spacing="1.2" text-anchor="middle">&amp; DELI</text>
+  <text x="180" y="207" fill="#18304a" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="900" letter-spacing="1.2" text-anchor="middle">&amp; DELI</text>
 </svg>

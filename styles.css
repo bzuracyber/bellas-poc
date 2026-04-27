@@ -245,7 +245,7 @@ h3 {
 .split > div:first-child p,
 .section-heading p,
 .visit-note,
-footer p {
+.site-footer p {
   color: var(--muted);
 }
 
@@ -326,13 +326,13 @@ address {
   border: 0;
 }
 
-footer {
+.site-footer {
   padding: 28px clamp(18px, 5vw, 72px);
   border-top: 1px solid var(--line);
   background: var(--paper);
 }
 
-footer p {
+.site-footer p {
   max-width: 980px;
   margin-bottom: 0;
   font-size: 0.92rem;
@@ -714,18 +714,35 @@ section.visit {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 18px;
+  width: 100%;
   margin-top: auto;
-  padding-top: 24px;
+  padding: 24px 0 0;
   border-top: 1px solid var(--line);
+  background: transparent;
   color: var(--slate-2);
   font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
-.featured footer {
+.card-body footer span {
+  min-width: 0;
+}
+
+.card-body footer b {
+  flex: 0 0 auto;
+  color: var(--gold-deep);
+  font-weight: 800;
+}
+
+.service-card.featured .card-body footer {
   border-color: rgba(243, 236, 223, 0.14);
   color: rgba(243, 236, 223, 0.62);
+}
+
+.service-card.featured .card-body footer b {
+  color: var(--gold);
 }
 
 .marquee {
